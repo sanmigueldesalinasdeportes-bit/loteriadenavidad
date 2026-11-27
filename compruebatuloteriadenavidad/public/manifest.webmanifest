@@ -1,0 +1,10 @@
+{
+  "name": "Comprueba tu Lotería de Navidad",
+  "short_name": "Mi Lotería",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBFAF6",
+  "theme_color": "#5E0F1C",
+  "lang": "es",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

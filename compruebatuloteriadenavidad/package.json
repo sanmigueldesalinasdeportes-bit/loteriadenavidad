@@ -1,0 +1,10 @@
+{
+  "name": "compruebatuloteriadenavidad",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Comprueba tus décimos de la Lotería de Navidad 2026 en directo",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

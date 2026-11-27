@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Comprueba tu Lotería de Navidad 2026</title>
+  <meta name="description" content="Guarda tus décimos y participaciones y descubre en directo, el 22 de diciembre, si te ha tocado algo en el Sorteo de Navidad 2026 y cuánto cobras.">
+  <meta name="theme-color" content="#5E0F1C">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta property="og:title" content="Comprueba tu Lotería de Navidad 2026">
+  <meta property="og:description" content="Apunta tus números y mira en directo qué premio te ha tocado.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700;6..96,800&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__fila">
+      <a class="marca" href="#/" aria-label="Comprueba tu Lotería de Navidad, inicio">
+        <span class="marca__bola" aria-hidden="true">22</span>
+        <span class="marca__texto">Comprueba tu<br><strong>Lotería de Navidad</strong></span>
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+      <nav id="nav" class="nav" aria-label="Principal">
+        <a href="#/directo" data-ruta="directo">En directo</a>
+        <a href="#/mis-decimos" data-ruta="mis-decimos">Mis décimos</a>
+        <a href="#/comprobar" data-ruta="comprobar">Comprobar un número</a>
+        <a href="#/premios" data-ruta="premios">Premios y cobro</a>
+        <span class="nav__sesion" id="nav-sesion"></span>
+      </nav>
+    </div>
+    <div class="estado-barra" id="estado-barra" role="status" aria-live="polite"></div>
+  </header>
+
+  <main id="principal" tabindex="-1"></main>
+
+  <footer class="pie">
+    <div class="pie__fila">
+      <p><strong>Comprueba tu Lotería de Navidad.</strong> Sorteo Extraordinario del 22 de diciembre de 2026.</p>
+      <p>Los resultados de esta web son orientativos y pueden tardar unos segundos en llegar. Antes de cobrar o tirar un décimo, compruébalo siempre en la lista oficial de <a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener">Loterías y Apuestas del Estado</a>. Web independiente, sin relación con SELAE.</p>
+      <p>Juega con responsabilidad. Solo pueden jugar los mayores de 18 años.</p>
+    </div>
+  </footer>
+
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <canvas id="confeti" aria-hidden="true"></canvas>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
